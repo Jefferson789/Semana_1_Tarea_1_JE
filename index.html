@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 1 - Tarea 1 Jefferson Enriquez</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="calculadora.js"></script>
+</head>
+<body>
+    <header>
+        <h1>SEMANA 1 TAREA 1</h1>
+        <p>Desarrollar una pagina web personal, en donde debe mostrar su información (html y CSS) y dentro de la pagina web debe estar una calculadora</p>
+    </header>
+
+    <section class="informacion">
+        <h2>INFORMACION</h2>
+        <p>Nombre: Jefferson Enriquez</p>
+        <p>Universidad: Uniandes</p>
+        <p>Materia: Aplicaciones Web</p>
+        <p>Carrera: Ingenieria en Software</p>
+        <p>Nivel: Sexto Semestre</p>
+    </section>
+
+    <section class="calculadora">
+        <h2>Calculadora</h2>
+        <div class="caja_calculadora">
+            <input type="text" id="pantalla" readonly>
+            <div class="botones">
+                <button onclick="agregar('7')">7</button>
+                <button onclick="agregar('8')">8</button>
+                <button onclick="agregar('9')">9</button>
+                <button onclick="agregar('/')">/</button>
+                <button onclick="agregar('4')">4</button>
+                <button onclick="agregar('5')">5</button>
+                <button onclick="agregar('6')">6</button>
+                <button onclick="agregar('*')">x</button>
+                <button onclick="agregar('1')">1</button>
+                <button onclick="agregar('2')">2</button>
+                <button onclick="agregar('3')">3</button>
+                <button onclick="agregar('-')">-</button>
+                <button onclick="agregar('0')">0</button>
+                <button onclick="agregar('.')">.</button>
+                <button onclick="calcular()">=</button>
+                <button onclick="agregar('+')">+</button>
+                <button onclick="borrar()">C</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Hecho por Jefferson Enriquez - 2026</p>
+    </footer>
+   
+</body>
+</html>
